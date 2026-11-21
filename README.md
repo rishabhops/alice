@@ -1,3 +1,7 @@
+> **Latest Alice Music Bot:** [thanosbots/Alice](https://github.com/thanosbots/Alice) is the maintained Alice 2.x repository by Rishabh Anand / Thanos Pro.
+>
+> This repository contains older Alice code. See the [current documentation](https://alicemusic.online/) for deployment guides.
+
 <h1 align="center">🎵 Alice Music Bot 🎵</h1>
 
 <p align="center">
